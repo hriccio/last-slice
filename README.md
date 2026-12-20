@@ -90,6 +90,8 @@ The APK is written to `apps/mobile/build/app/outputs/flutter-apk/app-debug.apk`.
 - `supabase/migrations/`: demo menu schema and seed data, plus private demo order storage
 - `specs/`: product contracts and feature specifications
 
+See [Possible future improvements](specs/future-improvements.md) for Supabase ideas to revisit.
+
 The API does not return customer contact or address data from order tracking. No payment credentials are collected.
 
 ### Public kitchen board
